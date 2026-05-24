@@ -6,7 +6,7 @@ A console-based **Loan Management Application** written in **C++** that demonstr
 
 ## 📋 Table of Contents
 
-- [Features](#features)
+- [Features](#Features)
 - [Data Structures Used](#data-structures-used)
 - [System Requirements](#system-requirements)
 - [Installation](#installation)
